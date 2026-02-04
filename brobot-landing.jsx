@@ -43,7 +43,7 @@ export default function BrobotLanding() {
           min-height: 100vh;
         }
 
-        /* Header */
+        
         .header {
           background: #1a1a2e;
           color: white;
@@ -84,7 +84,7 @@ export default function BrobotLanding() {
           color: #00d4ff;
         }
 
-        /* Hero Section */
+      
         .hero {
           background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
           color: white;
@@ -121,7 +121,7 @@ export default function BrobotLanding() {
           box-shadow: 0 5px 15px rgba(0,212,255,0.4);
         }
 
-        /* About Section */
+       
         .about {
           padding: 4rem 5%;
           background: #f5f5f5;
@@ -163,7 +163,7 @@ export default function BrobotLanding() {
           font-size: 10rem;
         }
 
-        /* Robots Section */
+       
         .robots {
           padding: 4rem 5%;
           background: white;
@@ -230,7 +230,7 @@ export default function BrobotLanding() {
           color: #666;
         }
 
-        /* Services Section */
+        
         .services {
           padding: 4rem 5%;
           background: #1a1a2e;
@@ -274,7 +274,7 @@ export default function BrobotLanding() {
           color: #e0e0e0;
         }
 
-        /* Contact Section */
+        
         .contact {
           padding: 4rem 5%;
           background: #f5f5f5;
@@ -306,7 +306,7 @@ export default function BrobotLanding() {
           font-size: 1.5rem;
         }
 
-        /* Footer */
+        
         .footer {
           background: #1a1a2e;
           color: white;
@@ -318,7 +318,7 @@ export default function BrobotLanding() {
           color: #e0e0e0;
         }
 
-        /* Responsive */
+        
         @media (max-width: 768px) {
           .nav-links {
             gap: 1rem;
@@ -385,7 +385,7 @@ export default function BrobotLanding() {
         }
       `}</style>
 
-      {/* Header */}
+      
       <header className="header">
         <nav className="nav">
           <div className="logo">BROBOT</div>
@@ -399,14 +399,14 @@ export default function BrobotLanding() {
         </nav>
       </header>
 
-      {/* Hero Section */}
+    
       <section className="hero" id="home">
         <h1>Welcome to Brobot</h1>
         <p>Advanced Robots for Your Business Needs</p>
         <button className="cta-btn">Get Started</button>
       </section>
 
-      {/* About Section */}
+      
       <section className="about" id="about">
         <div className="container">
           <h2 className="section-title">About Us</h2>
@@ -433,7 +433,7 @@ export default function BrobotLanding() {
         </div>
       </section>
 
-      {/* Robots Section */}
+      
       <section className="robots" id="robots">
         <div className="container">
           <h2 className="section-title">Our Robots</h2>
@@ -459,7 +459,7 @@ export default function BrobotLanding() {
         </div>
       </section>
 
-      {/* Services Section */}
+      
       <section className="services" id="services">
         <div className="container">
           <h2 className="section-title">Our Services</h2>
@@ -488,7 +488,7 @@ export default function BrobotLanding() {
         </div>
       </section>
 
-      {/* Contact Section */}
+      
       <section className="contact" id="contact">
         <div className="container">
           <h2 className="section-title">Contact Us</h2>
@@ -512,7 +512,7 @@ export default function BrobotLanding() {
         </div>
       </section>
 
-      {/* Footer */}
+      
       <footer className="footer">
         <div className="container">
           <p>&copy; 00241 xyz.</p>
